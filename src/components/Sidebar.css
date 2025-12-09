@@ -1,0 +1,137 @@
+/* ============================================
+   Sidebar Styles
+   ============================================ */
+
+.sidebar {
+  width: 280px;
+  background: #f9fafb;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.sidebar-header {
+  padding: 20px;
+  border-bottom: 1px solid #e5e7eb;
+  background: white;
+}
+
+.sidebar-header h2 {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.sidebar-header p {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.sidebar-section {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.sidebar-section h3 {
+  margin: 0 0 12px 0;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #6b7280;
+  letter-spacing: 0.5px;
+}
+
+.node-palette {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.draggable-node {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: grab;
+  transition: all 0.2s;
+}
+
+.draggable-node:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.15);
+  transform: translateX(4px);
+}
+
+.draggable-node:active {
+  cursor: grabbing;
+}
+
+.draggable-node-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.draggable-node-info {
+  flex: 1;
+}
+
+.draggable-node-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.instructions-list {
+  margin: 0;
+  padding: 0 0 0 20px;
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.8;
+}
+
+.instructions-list li {
+  margin-bottom: 4px;
+}
+
+.sidebar-actions {
+  padding: 16px 20px;
+  margin-top: auto;
+  border-top: 1px solid #e5e7eb;
+  background: white;
+}
+
+/* Reuse button styles */
+.btn {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-danger {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+.btn-danger:hover {
+  background: #fee2e2;
+}
+
+.btn-block {
+  width: 100%;
+}
